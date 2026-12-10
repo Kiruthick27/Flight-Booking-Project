@@ -1,6 +1,8 @@
 package com.example.FlightBooking.entity;
 
 import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
@@ -23,7 +25,8 @@ public class Booking {
 	private Passenger passenger;
 	
 	@Id
-	private int bookingId;
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
+	private Integer bookingId;
 	
 	private String bookingDate;
 	private int numberOfSeats;

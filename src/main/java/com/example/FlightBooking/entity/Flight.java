@@ -27,7 +27,7 @@ public class Flight {
 	
 	private String flightNumber;
 	private String airLineName;
-	private double price;
+	private Double price;
 	
 	
 }

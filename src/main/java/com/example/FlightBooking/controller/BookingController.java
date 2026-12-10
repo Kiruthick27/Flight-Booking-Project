@@ -11,6 +11,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import com.example.FlightBooking.dto.BookingRequest;
 import com.example.FlightBooking.entity.Booking;
 import com.example.FlightBooking.service.BookingService;
 
@@ -22,7 +23,7 @@ public class BookingController {
 	private BookingService bookingService;
 	
 	@PostMapping("/save")
-	public Booking saveBooking(@RequestBody Booking booking) {
+	public Booking saveBooking(@RequestBody BookingRequest booking) {
 		return bookingService.saveBooking(booking);
 	}
 	
