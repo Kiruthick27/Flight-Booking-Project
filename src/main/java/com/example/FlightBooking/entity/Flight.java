@@ -1,5 +1,7 @@
 package com.example.FlightBooking.entity;
 
+import java.time.LocalDate;
+
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
@@ -28,6 +30,7 @@ public class Flight {
 	private String flightNumber;
 	private String airLineName;
 	private Double price;
+	private LocalDate departureDate;
 	
 	
 }

@@ -1,5 +1,6 @@
 package com.example.FlightBooking.service;
 
+import java.time.LocalDate;
 import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
@@ -20,6 +21,9 @@ public class FlightService {
 	
 	public List<Flight> getAllFlight() {
 		return flightRepo.findAll();
+	}
+	public List<Flight> getFlightsByDate(LocalDate date) {
+	    return flightRepo.findByDepartureDate(date);
 	}
 	
 	public Flight getByFlightId(int id) {
