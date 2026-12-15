@@ -1,4 +1,15 @@
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f8f7ff;
+  color: #25213b;
+}
 nav {
   display: flex;
   justify-content: space-between;
@@ -96,4 +107,373 @@ nav a {
   border: none;
   border-radius: 5px;
   cursor: pointer;
+}
+.booking-success {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+.booking-success h2 {
+  color: #16a34a;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+.booking-success h2 {
+  color: #16a34a;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+.booking-success p:last-child {
+  background: #dcfce7;
+  color: #166534;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 15px;
+}
+.booking-success {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.booking-success:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.18);
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: white;
+  box-shadow: 0 3px 15px rgba(112, 71, 235, 0.08);
+}
+
+nav h2 {
+  color: #7047eb;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+nav div {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #25213b;
+  font-size: 15px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #7047eb;
+}
+.hero {
+  padding: 80px 7%;
+  text-align: center;
+  background: linear-gradient(135deg, #7047eb, #a78bfa);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 35px;
+  color: #f3efff;
+}
+.search-box {
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  gap: 15px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 25px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(37, 33, 59, 0.15);
+}
+
+.search-box div {
+  flex: 1;
+  text-align: left;
+}
+
+.search-box label {
+  display: block;
+  color: #25213b;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd6fe;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-box input:focus {
+  border-color: #7047eb;
+  box-shadow: 0 0 0 3px rgba(112, 71, 235, 0.12);
+}
+
+.search-box button {
+  padding: 14px 24px;
+  background: #7047eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #5932d1;
+}
+.flight-results {
+  padding: 50px 7%;
+}
+
+.flight-results h2 {
+  color: #7047eb;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.flight-card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(37, 33, 59, 0.08);
+  border: 1px solid #eee9ff;
+  transition: 0.3s ease;
+}
+
+.flight-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(112, 71, 235, 0.15);
+}
+
+.flight-card h3 {
+  color: #7047eb;
+  margin-bottom: 12px;
+}
+
+.flight-card p {
+  color: #55516b;
+  margin-bottom: 10px;
+}
+
+.flight-card button {
+  padding: 11px 22px;
+  background: #7047eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.flight-card button:hover {
+  background: #5932d1;
+}
+.booking-form {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(112, 71, 235, 0.12);
+  border: 1px solid #eee9ff;
+}
+
+.booking-form h2 {
+  color: #7047eb;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.booking-form h3 {
+  color: #39304f;
+  margin: 18px 0 12px;
+}
+
+.booking-form p {
+  color: #666078;
+  margin-bottom: 15px;
+}
+
+.booking-form label {
+  display: block;
+  margin: 15px 0 8px;
+  color: #39304f;
+  font-weight: 600;
+}
+
+.booking-form input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd6fe;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+.booking-form input:focus {
+  border-color: #7047eb;
+  box-shadow: 0 0 0 3px rgba(112, 71, 235, 0.12);
+}
+
+.booking-form button {
+  margin-top: 20px;
+  padding: 13px 25px;
+  background: #7047eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.booking-form button:hover {
+  background: #5932d1;
+}
+.booking-success {
+  max-width: 650px;
+  margin: 60px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #e9e2ff;
+  box-shadow: 0 12px 35px rgba(112, 71, 235, 0.15);
+  text-align: center;
+}
+
+.booking-success h2 {
+  color: #16a34a;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.booking-success p {
+  font-size: 16px;
+  color: #444;
+  margin: 12px 0;
+  padding: 12px;
+  background: #f8f7ff;
+  border-radius: 8px;
+}
+
+.booking-success p:last-child {
+  background: #dcfce7;
+  color: #166534;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.booking-success button {
+  margin-top: 20px;
+  padding: 14px 28px;
+  background: #7047eb;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.booking-success button:hover {
+  background: #5932d1;
+  transform: translateY(-2px);
+}
+@media (max-width: 768px) {
+
+  nav {
+    flex-direction: column;
+    gap: 18px;
+    padding: 20px;
+  }
+
+  nav div {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero {
+    padding: 50px 20px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .search-box {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 20px;
+  }
+
+  .search-box div {
+    width: 100%;
+  }
+
+  .search-box button {
+    width: 100%;
+  }
+
+  .flight-results {
+    padding: 35px 20px;
+  }
+
+  .booking-form,
+  .booking-success {
+    width: calc(100% - 30px);
+    margin: 25px auto;
+    padding: 22px;
+  }
+}
+button {
+  transition: all 0.3s ease;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+button:focus-visible {
+  outline: 3px solid #c4b5fd;
+  outline-offset: 3px;
+}
+.flight-results > p {
+  color: #77718d;
+  font-size: 16px;
+  margin-top: 15px;
+}
+
+.search-box input::placeholder {
+  color: #aaa3bd;
+}
+
+.search-box input:hover {
+  border-color: #a78bfa;
 }
